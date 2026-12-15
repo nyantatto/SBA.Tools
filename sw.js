@@ -1,5 +1,5 @@
 /* SBA Logbook service worker — the whole app is one HTML file, cached on first open so it runs offline. */
-const CACHE='sba-logbook-2.2.0-8c97c0d733';
+const CACHE='sba-logbook-2.3.0-45f553dad2';
 const CORE=['./','./index.html','./manifest.webmanifest','./install.html','./icons/icon-192.png','./icons/icon-512.png','./icons/maskable-512.png','./icons/apple-touch-icon.png'];
 self.addEventListener('install',e=>{e.waitUntil(caches.open(CACHE).then(c=>c.addAll(CORE.map(u=>new Request(u,{cache:'reload'})))).then(()=>self.clients.matchAll().then(cl=>{if(!cl.length)return self.skipWaiting()})))});
 self.addEventListener('activate',e=>{e.waitUntil(caches.keys().then(ks=>Promise.all(ks.filter(k=>k.startsWith('sba-logbook-')&&k!==CACHE).map(k=>caches.delete(k)))).then(()=>self.clients.claim()))});
