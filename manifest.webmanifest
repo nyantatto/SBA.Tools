@@ -1,7 +1,7 @@
 {
  "name": "SBA Logbook",
  "short_name": "SBA Logbook",
- "description": "Significant Behavior Assessment — observasi, roleplay, nilai dan profiling. Bekerja offline.",
+ "description": "Significant Behavior Assessment: observasi, roleplay, nilai dan profiling. Bekerja offline.",
  "id": "./",
  "start_url": "./index.html",
  "scope": "./",
