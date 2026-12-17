@@ -1,10 +1,10 @@
-SBA Logbook 2.0.0 — versi aplikasi (PWA)
+SBA Logbook 3.0.0, versi aplikasi (PWA)
 ==========================================
 
 Isi folder ini:
   index.html            aplikasinya (sama dengan sba-tool.html + kemampuan offline & pasang)
   install.html          halaman panduan pemasangan untuk trainer / observer
-  sw.js                 service worker — menyimpan aplikasi di perangkat agar jalan offline
+  sw.js                 service worker, menyimpan aplikasi di perangkat agar jalan offline
   manifest.webmanifest  nama, ikon dan warna aplikasi
   icons/                ikon aplikasi
 
