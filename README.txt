@@ -1,4 +1,4 @@
-SBA Logbook 3.2.1, versi aplikasi (PWA)
+SBA Logbook 3.2.2, versi aplikasi (PWA)
 ==========================================
 
 Isi folder ini:
