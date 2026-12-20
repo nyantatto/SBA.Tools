@@ -1,4 +1,4 @@
-SBA Logbook 4.2.0, versi aplikasi (PWA)
+SBA Logbook 4.4.0, versi aplikasi (PWA)
 ==========================================
 
 Isi folder ini:
