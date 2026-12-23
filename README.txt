@@ -1,4 +1,4 @@
-BTS 4.7.1, versi aplikasi (PWA)
+BTS 4.7.2, versi aplikasi (PWA)
 ==========================================
 
 Isi folder ini:
