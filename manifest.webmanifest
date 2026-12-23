@@ -1,7 +1,7 @@
 {
- "name": "SBA Logbook",
- "short_name": "SBA Logbook",
- "description": "Significant Behavior Assessment: observasi, roleplay, nilai dan profiling. Bekerja offline.",
+ "name": "BTS · BEA Talent Scope",
+ "short_name": "BTS",
+ "description": "BEA Talent Scope: observasi, roleplay, nilai dan profiling. Bekerja offline.",
  "id": "./",
  "start_url": "./index.html",
  "scope": "./",
